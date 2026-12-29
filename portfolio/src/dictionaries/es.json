@@ -15,6 +15,10 @@
   "projects": {
     "whatIHaveWorkedOn": "En lo que he trabajado",
     "description": "Aquí hay algunos proyectos en los que he trabajado en los últimos años",
+    "countryfinder": {
+      "title": "Country Finder",
+      "description": "Siete pequeños juegos de navegador para aprender los países del mundo: encuéntralos en un mapa en blanco, escribe sus nombres o reconócelos por su bandera y su silueta. Incluye 197 países en 23 mapas, con estadísticas y clasificaciones para los jugadores registrados. Country Finder está desarrollado con next.js, D3 y Supabase."
+    },
     "lolili": {
       "title": "Lolili",
       "description": "Una aplicación para tu propia biblioteca: escanea libros con el código de barras, ordénalos en categorías de colores y controla quién ha tomado prestado qué. Lolili está desarrollada con SwiftUI y SwiftData para iPhone y iPad."

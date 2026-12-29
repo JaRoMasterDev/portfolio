@@ -1,4 +1,6 @@
 import React from "react";
+import CountryFinderIcon from "../../../../public/CountryFinderIcon.png";
+import CountryFinderScreenshot from "../../../../public/CountryFinderScreenshot.jpeg";
 import MotoMeetIcon from "../../../../public/MotoMeetIcon.png";
 import MotoMeetScreenshot from "../../../../public/MotoMeetScreenshot.jpeg";
 import MyGainplan from "../../../../public/MyGainplanScreenshot.jpeg";
@@ -29,6 +31,13 @@ export default function Projects({
         link="https://motomeet.app"
         image={MotoMeetIcon}
         hoverImage={MotoMeetScreenshot}
+      />
+      <Project
+        title={dict.countryfinder.title}
+        description={dict.countryfinder.description}
+        link="https://geo-games.jarne-rolf.de"
+        image={CountryFinderIcon}
+        hoverImage={CountryFinderScreenshot}
       />
       <Project
         title={dict.lolili.title}

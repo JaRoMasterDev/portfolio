@@ -15,6 +15,10 @@
   "projects": {
     "whatIHaveWorkedOn": "Waar ik aan heb gewerkt",
     "description": "Hier zijn enkele projecten waaraan ik de afgelopen jaren heb gewerkt",
+    "countryfinder": {
+      "title": "Country Finder",
+      "description": "Zeven kleine browsergames om de landen van de wereld te leren: vind ze op een blanco kaart, typ hun namen of herken ze aan hun vlag en vorm. Met 197 landen op 23 kaarten, plus statistieken en ranglijsten voor ingelogde spelers. Country Finder is gebouwd met next.js, D3 en Supabase."
+    },
     "lolili": {
       "title": "Lolili",
       "description": "Een app voor je eigen boekenkast: scan boeken via de barcode, orden ze in gekleurde categorieën en houd bij wie wat heeft geleend. Lolili is gebouwd met SwiftUI en SwiftData voor iPhone en iPad."
